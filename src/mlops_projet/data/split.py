@@ -2,7 +2,10 @@ import pandas as pd  # pour annoter les types renvoyés
 from sklearn.model_selection import train_test_split  # coupe X et y au hasard, en deux
 
 from mlops_projet.data.load import load_bank_data  # séance 2 : la fonction qui lit bank-full.csv
-from mlops_projet.features.build import build_features, build_target  # séance 2 : features (X) et cible (y)
+from mlops_projet.features.build import (  # séance 2 : features (X) et cible (y)
+    build_features,
+    build_target,
+)
 
 SEED = 42  # graine : le même découpage à chaque lancement
 TEST_SIZE = 0.2  # 20 % du fichier pour le test
