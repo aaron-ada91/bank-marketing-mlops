@@ -8,7 +8,9 @@ Y = np.array([1, 0, 1, 0])
 PROBA = np.array([0.9, 0.4, 0.2, 0.05])
 
 
-@pytest.mark.parametrize(("seuil", "attendu"), [(0.5, 55), (0.3, 60), (0.1, 15), (0.0, 20)])
+@pytest.mark.parametrize(
+    ("seuil", "attendu"), [(0.5, 55), (0.4, 60), (0.3, 60), (0.1, 15), (0.0, 20)]
+)
 def test_cout_par_seuil(seuil, attendu):
     assert cout_metier(Y, PROBA, seuil) == attendu
 
