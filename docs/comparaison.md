@@ -109,3 +109,13 @@ sélectionnerait celui qui a eu de la chance sur ces 9 043 clients précis : le 
 deuxième validation et le chiffre annoncé serait trop optimiste. On **choisit** donc sur la
 validation (`cout_val`), puis on **annonce** une seule fois le résultat du modèle choisi sur le test
 (`cout_test` = 28 650 € pour hgb).
+
+## TP4 Partie 1 — Registre de modèles
+
+### 1. Pourquoi l'API de la séance 5 chargera-t-elle `@champion`, et non `version 2` ?
+
+(ta réponse)
+
+### 2. Pourquoi le challenger doit-il être un autre type de modèle ?
+
+(ta réponse)
