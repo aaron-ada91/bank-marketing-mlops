@@ -114,8 +114,16 @@ validation (`cout_val`), puis on **annonce** une seule fois le résultat du mod�
 
 ### 1. Pourquoi l'API de la séance 5 chargera-t-elle `@champion`, et non `version 2` ?
 
-(ta réponse)
+Parce que le numéro de version ne bouge jamais : `version 2`, ce sera toujours ce hgb-là. Si
+l'API chargeait `version 2` en dur, il faudrait modifier son code et la redéployer à chaque fois
+qu'on change de modèle. Avec `@champion`, l'API demande juste « le modèle de prod » : pour passer
+à un nouveau modèle, ou revenir à l'ancien si le nouveau pose problème, on déplace l'étiquette dans
+le registre et le code de l'API ne change pas.
 
 ### 2. Pourquoi le challenger doit-il être un autre type de modèle ?
 
-(ta réponse)
+Le challenger, c'est notre roue de secours. Si on prenait un autre hgb (même algo, réglage un peu
+différent), il ferait à peu près les mêmes erreurs, sur les mêmes clients, et il réagirait pareil
+si les données changent : le jour où le champion lâche, il lâcherait sans doute avec. Avec un
+autre type de modèle (ici rf face à hgb), les erreurs ne sont pas les mêmes, donc c'est un vrai
+plan B, et comparer les deux nous apprend vraiment quelque chose.
